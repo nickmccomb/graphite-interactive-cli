@@ -54,7 +54,7 @@
     "@clack/prompts": "^1.1.0",
     "citty": "^0.2.1",
     "consola": "^3.4.0",
-    "execa": "^9.5.2",
+    "execa": "^10.2.1",
     "is-interactive": "^2.0.0",
     "picocolors": "^1.1.1",
     "read-package-up": "^11.0.0",
